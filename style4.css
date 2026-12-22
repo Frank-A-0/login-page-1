@@ -194,11 +194,11 @@ button {
 
 @media (max-width: 420px) {
 
-    .form-box {
+    .login-form,.login-message {
         padding: 25px 20px;
     }
 
-    .form-box h1 {
+    .login-form,.login message h1 {
         font-size: 24px;
     }
 
